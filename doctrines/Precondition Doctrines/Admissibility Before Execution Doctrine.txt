@@ -1,0 +1,76 @@
+Admissibility Before Execution Doctrine
+A decision path must remain admissible at the moment of execution, not merely valid at the moment of design.
+
+---
+
+AI governance often evaluates systems too early and too abstractly. It asks whether the model was approved, whether controls were documented, whether workflows were authorized, and whether the system behaves consistently with policy. Those questions matter, but they are incomplete.
+
+A system may be fully approved, technically sound, and internally coherent, yet still act without authority when execution conditions have changed.
+
+That is the governance failure.
+
+The issue is not whether the system was once valid. The issue is whether it is still admissible to act now.
+
+Authority can expire. Conditions can shift. Constraints can change. Escalation thresholds can be crossed. Human responsibility can move. Business context can materially alter the meaning of the same action. When execution continues without re-evaluating admissibility, the organization mistakes prior approval for present permission.
+
+This is where governance fails in modern AI systems.
+
+Most organizations still govern AI as if design-time approval is enough. It is not. Admissibility must be examined at execution time. The system must not only function correctly; it must retain the right to act under current conditions.
+
+Admissibility Before Execution Doctrine holds that no AI-driven action should proceed unless the organization can determine, at the point of execution, that the action remains authorized, contextually appropriate, and within current decision rights.
+
+This doctrine shifts governance from static approval to live legitimacy.
+
+It asks:
+
+Was this system approved?
+That is a design question.
+
+Is this action still admissible right now?
+That is the governance question.
+
+Where that distinction is ignored, risk concentrates silently. Nothing appears broken. The system continues. The workflow executes. The decision looks valid. But the underlying authority may already have expired.
+
+That is how organizations create defensible systems on paper and indefensible actions in practice.
+
+---
+
+Core Principle
+
+Execution is not justified by prior coherence alone.
+Execution is justified only when present conditions still make the action admissible.
+
+---
+
+Governance Implication
+
+If admissibility cannot be verified at the point of execution, the system should pause, escalate, or stop.
+
+---
+
+Board-Level Question
+
+What prevents this system from acting correctly after it has lost the right to act?
+
+---
+
+Relationship to Other Doctrines and Canonicals
+
+This doctrine provides a direct bridge to:
+- AI Stop Authority™ — the power to halt when admissibility fails
+- AI Intervention Architecture™ — the structure that makes stopping possible
+- Execution-Time Authority Doctrine — one of the operating mechanisms within admissibility
+- Decision Reconstruction — the evidentiary test of whether admissibility was verifiable
+
+---
+
+Canonical Doctrine Statement
+
+A system's ability to act is not determined solely by prior approval or internal coherence, but by whether the action remains authorized, appropriate, and admissible at the moment of execution.
+
+---
+
+UPproach™
+Structural governance for AI systems
+© 2026 UPproach. All rights reserved.
+Contact: tom@upproach.ai

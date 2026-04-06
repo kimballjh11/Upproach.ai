@@ -1,0 +1,87 @@
+About UPproach
+
+---
+
+UPproach formalizes the structural risks of AI and automation into disciplined governance frameworks. The work is designed for leaders operating in regulated, operationally complex environments—where unclear ownership, weak process design, and diffused accountability become expensive only after scale.
+
+---
+
+Why UPproach Exists
+
+AI does not create value on its own. It amplifies what already exists—processes, assumptions, incentives, and decision structures. When governance is unclear, AI does not fix the weakness. It scales it.
+
+UPproach exists to surface those weaknesses before deployment embeds them into operating reality—when the cost of correction is still manageable and accountability can still be assigned.
+
+---
+
+What "Structural Risk" Means
+
+Structural risk is not a model problem. It is the failure mode that emerges when:
+
+- Decision rights are assumed rather than defined
+- Ownership exists in job titles, but not in named accountability
+- Processes are automated before they are viable
+- Oversight is treated as an afterthought instead of a lifecycle responsibility
+- Second- and third-order consequences are ignored until they become visible
+
+---
+
+How This Work Was Built
+
+The UPproach frameworks were built through decades inside environments where:
+
+- Controls matter (SOX/IT controls and audit realities)
+- Security and governance are non-negotiable (banking and regulated operations)
+- Operational complexity is real (manufacturing, supply chain, healthcare IT)
+- Failure isn't theoretical—it is measurable, reputational, and expensive
+
+This work is not advisory theater. It is structural—designed to withstand incentives, politics, and scale.
+
+---
+
+The Frameworks
+
+UPproach frameworks are designed to work together:
+
+- Truth Before It Costs Millions™ — a diagnostic discipline for surfacing governance gaps before scale
+- Wisdom Erosion™ — the loss of institutional knowledge when automation removes human friction without preserving context
+- Accountability Erosion™ — the diffusion of named ownership when AI influences decisions without clear responsibility
+- AISLC™ (Artificial Intelligence System Lifecycle) — lifecycle governance across ownership, decision rights, monitoring, and adjustment authority
+
+These frameworks define risk before automation embeds it.
+
+---
+
+Begin With Clarity
+
+If your organization is adopting AI, the first question is not "Which tool?"
+
+It is:
+
+Do we have the governance structure to survive scale?
+
+Start with Truth Before It Costs Millions™ to surface structural risk before automation embeds it permanently.
+
+---
+
+About Tom Staskiewicz
+
+Tom Staskiewicz is a senior business process strategist and AI governance advisor with more than three decades of experience inside regulated and operationally complex environments.
+
+He is a former IBM systems engineer and has served in environments where governance failure was not theoretical — it was measurable, reputational, and expensive.
+
+Tom's approach is grounded in a simple principle:
+
+AI does not create discipline.
+It amplifies what already exists.
+
+His work focuses on clarifying ownership, defining decision rights, pressure-testing process viability, and assigning lifecycle oversight before automation embeds structural weakness into scale.
+
+Tom is the originator of Truth Before It Costs Millions™, Wisdom Erosion™, Accountability Erosion™, and AISLC™.
+
+---
+
+UPproach™
+Structural Risk Architecture for AI
+© 2026 UPproach. All rights reserved.
+Contact: tom@upproach.ai

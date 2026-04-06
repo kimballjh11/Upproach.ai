@@ -1,0 +1,315 @@
+Decision Creep™
+The gradual expansion of AI decision authority beyond what was originally intended, approved, or governed
+
+---
+
+Canonical Definition
+
+Decision Creep™ is the gradual, often unrecognized expansion of AI decision authority beyond its originally intended scope, without corresponding increases in governance, visibility, accountability, or formal reauthorization.
+
+It does not usually begin as misconduct, failure, or recklessness.
+
+It begins as convenience.
+
+A system that was introduced to assist begins to influence.
+A system that was meant to influence begins to guide.
+A system that was expected to guide begins to decide.
+And over time, the organization no longer recognizes how much authority has actually shifted.
+
+That shift is rarely announced.
+
+It accumulates.
+
+---
+
+Core Principle
+
+AI does not typically become dangerous because too much authority was granted all at once.
+
+It becomes dangerous because:
+
+authority expands over time without being formally reapproved, rebounded, or re-governed.
+
+This is the essence of Decision Creep™.
+
+---
+
+What Decision Creep™ Is Not
+
+Decision Creep™ is not merely:
+- Automation growth
+- Workflow maturity
+- Product evolution
+- Normal operational scaling
+
+Those may be visible and intentional.
+
+Decision Creep™ is different.
+
+It occurs when decision authority changes faster than governance awareness.
+
+The system begins doing more, influencing more, deciding more, or being relied upon more than the organization originally contemplated — while governance structures continue behaving as if nothing material has changed.
+
+That is not maturity.
+
+That is unrecognized authority expansion.
+
+---
+
+How Decision Creep™ Happens
+
+Decision Creep™ rarely appears as a single moment.
+
+It develops in stages.
+
+Stage 1 — Suggestion
+AI provides information or options.
+Humans remain clearly responsible for the final decision.
+
+Stage 2 — Assistance
+AI becomes embedded into workflow and begins shaping how decisions are made.
+Human review still exists, but often becomes compressed.
+
+Stage 3 — Reliance
+Outputs become trusted.
+Review becomes lighter, faster, and increasingly assumptive.
+
+Stage 4 — Execution
+AI begins taking action within defined boundaries or pre-approved logic.
+
+Stage 5 — Expansion
+Boundaries stretch through convenience, exception handling, speed pressure, or operational dependence.
+
+Stage 6 — Normalization
+What was once monitored as "AI-assisted" is now treated as ordinary business process.
+
+At no single point may anyone have said:
+
+"We are increasing this system's decision authority."
+
+And yet that is exactly what occurred.
+
+---
+
+Why It Becomes Dangerous
+
+Decision Creep™ is dangerous because it changes not just what the system does, but what the organization is willing to let it do.
+
+And that distinction matters.
+
+The real issue is not technical capability.
+
+The real issue is institutional permission.
+
+A system may remain:
+- Technically coherent
+- Operationally stable
+- Policy-aligned
+- Internally traceable
+
+...while still having drifted beyond what the organization actually intended to authorize.
+
+That means the system can remain "correct" in operation while becoming incorrect in governance.
+
+And those are not the same thing.
+
+---
+
+The Governance Gap
+
+Decision Creep™ creates a widening gap between:
+
+What the AI is doing
+and
+What leadership believes it authorized
+
+That gap is where exposure accumulates.
+
+Because when an incident occurs, the organization will be forced to answer questions such as:
+- Who approved this level of authority?
+- When was that approval given?
+- What conditions was that approval based on?
+- What governance review occurred as authority expanded?
+- Who had authority to stop it?
+- Where is that documented?
+
+And too often, those answers are either incomplete, assumed, or entirely absent.
+
+---
+
+The Reinforcing Problem
+
+Decision Creep™ does not operate in isolation.
+
+It tends to create a self-reinforcing loop:
+- AI becomes more embedded
+- More teams begin depending on it
+- More outputs are accepted without challenge
+- More exceptions are tolerated
+- More operational reliance builds around it
+- The cost of stopping it rises
+
+And once stopping becomes expensive, organizations become less willing to revisit whether the authority expansion should have occurred in the first place.
+
+That is where governance begins to fail structurally.
+
+Because at that point, the question quietly changes from:
+
+"Should this still be allowed?"
+
+to:
+
+"Can we afford to interrupt it now?"
+
+That is not a technical threshold.
+
+That is a governance threshold.
+
+---
+
+Why Traditional Governance Often Misses It
+
+Traditional governance models tend to assume that authority is:
+- Explicitly granted
+- Clearly bounded
+- Periodically reviewed
+- Institutionally visible
+
+Decision Creep™ undermines all four assumptions.
+
+Because in practice:
+- Authority often expands informally
+- Boundaries often move through use
+- Reviews often focus on performance rather than scope
+- Visibility often declines as systems become normalized
+
+As a result, governance often monitors outcomes while failing to notice that the decision perimeter itself has shifted.
+
+This is why many organizations believe they are governing AI when in reality they are only governing its visible incidents.
+
+That is not the same thing.
+
+---
+
+Decision Creep™ and Stop Authority
+
+Decision Creep™ directly increases the importance of AI Stop Authority.
+
+Because the deeper AI becomes embedded, the harder it becomes to intervene.
+
+Early in the lifecycle, stopping AI may be inconvenient.
+
+Later, stopping AI may:
+- Disrupt operations
+- Interrupt customer workflows
+- Create political friction
+- Expose governance failure
+- Carry significant financial cost
+
+That means the more Decision Creep™ advances, the more expensive judgment becomes.
+
+And once human intervention becomes too disruptive to exercise, governance has already fallen behind the system.
+
+---
+
+The Intervention Window
+
+There is a limited point in the lifecycle where Decision Creep™ can still be corrected cleanly.
+
+This is the point where:
+- AI authority is expanding
+- Organizational dependence is increasing
+- But stopping or rebounding the system is still practical
+
+That period is the Intervention Window.
+
+Once that window closes:
+
+the organization may still retain theoretical authority to stop the system, but no longer possess practical willingness to do so.
+
+That is one of the clearest signs that governance has been overtaken by operational dependency.
+
+---
+
+Observable Indicators of Decision Creep™
+
+Decision Creep™ is often present when:
+- AI is being used beyond its originally approved purpose
+- No one can clearly define its current decision boundaries
+- Exceptions have become normal operating behavior
+- Human review exists in theory but is weak in practice
+- Decision authority is distributed but not owned
+- Governance documentation has not kept pace with operational reality
+- Stopping the system would materially disrupt the business
+
+These are not merely implementation issues.
+
+They are evidence that decision authority may have expanded without being explicitly governed.
+
+---
+
+Board-Level Significance
+
+Decision Creep™ is not fundamentally about whether the AI is effective.
+
+It is about whether the organization can demonstrate that it still controls what the AI is permitted to influence, decide, or execute.
+
+At the board and executive level, the issue is not simply:
+
+"Is the AI working?"
+
+It is:
+
+"Can we still prove we are governing what it has become?"
+
+That is a materially different question.
+
+And it is the one that matters when consequences surface.
+
+---
+
+Canonical Governance Standard
+
+If AI decision authority has expanded but cannot be evidenced, it has not been governed.
+
+---
+
+Closing Principle
+
+AI systems rarely cross a single obvious line from acceptable to unacceptable.
+
+They drift.
+
+They become useful.
+Then relied upon.
+Then embedded.
+Then difficult to question.
+Then expensive to stop.
+
+And in that progression:
+
+unauthorized authority becomes normalized — and unchallenged.
+
+That is Decision Creep™.
+
+---
+
+Author's Note
+
+Decision Creep™ is intended to describe the governance risk that emerges when AI decision authority expands incrementally through use, convenience, exception handling, and operational dependence — without formal reauthorization or corresponding governance control.
+
+It is not a technical failure pattern.
+It is a structural governance failure pattern.
+
+---
+
+First Use
+
+First use of the term "Decision Creep™" in AI governance context by Tom Staskiewicz.
+
+---
+
+UPproach™
+Structural governance for AI systems
+© 2026 UPproach. All rights reserved.
+Contact: tom@upproach.ai

@@ -1,0 +1,50 @@
+Board-Level AI Oversight Doctrine
+A board is not effectively overseeing AI because it has been briefed on AI, approved an AI policy, or received periodic updates on AI activity.
+
+---
+
+A board is effectively overseeing AI only when it can determine, with reasonable clarity and defensible evidence:
+
+- Where AI is influencing material processes
+- Who is accountable for that influence
+- What authority boundaries govern its use
+- How decisions and interventions are documented
+- Whether the organization retains the power to stop, limit, or reverse AI-driven action before harm becomes institutional
+
+Where these conditions do not exist, the board is not overseeing AI.
+It is receiving assurances about AI.
+
+---
+
+Doctrine Statement
+
+Boards do not oversee AI by being informed about it. They oversee AI by being able to evaluate exposure, accountability, authority, evidence, and intervention before consequences become material.
+
+If the board cannot test those conditions, its AI involvement is ceremonial, not supervisory.
+
+---
+
+The Board Oversight Test for AI
+
+A board is sufficiently involved in AI only if it can answer five questions:
+
+1. Where is AI materially influencing the organization?
+2. Who is explicitly accountable for each material use?
+3. What decisions is AI allowed to shape, support, or make?
+4. What evidence exists to reconstruct those decisions later?
+5. Who can stop the process, under what conditions, and with what authority?
+
+If the board cannot obtain clear answers to those questions, its oversight is incomplete.
+
+---
+
+Core Warning
+
+A board's AI involvement is not measured by awareness. It is measured by its ability to verify exposure, test accountability, challenge authority, reconstruct decisions, and require intervention before failure scales.
+
+---
+
+UPproach™
+Structural governance for AI systems
+© 2026 UPproach. All rights reserved.
+Contact: tom@upproach.ai

@@ -1,0 +1,46 @@
+Human Controls Must Remain Human Doctrine
+When a control exists to apply judgment, interrupt harm, challenge assumptions, or authorize action under changing conditions, that control must remain meaningfully human.
+
+---
+
+A control is not preserved merely because a human appears somewhere in the workflow. It is preserved only when a human retains the authority, awareness, competence, and practical ability to review, question, stop, or redirect the action before material harm occurs.
+
+Organizations fail this test when they confuse human presence with human control. A dashboard acknowledgment is not judgment. Passive monitoring is not intervention. Rubber-stamp approval is not oversight. If the human role has been reduced to confirming what the system has already decided, the control is no longer human, even if a person is still in the loop.
+
+This matters because many controls were created precisely for moments when rules are insufficient, context shifts, evidence conflicts, incentives distort behavior, or escalation becomes necessary. These are the moments where institutional judgment matters most. Once those controls are absorbed into automation, the organization may preserve speed and consistency while quietly losing scrutiny, challenge, and stop authority.
+
+Human controls must therefore be designed as active governance functions, not ceremonial checkpoints. The human must understand what is being decided, what assumptions are being made, what risk is being accepted, and what authority they hold to intervene. If those conditions do not exist, the control has been mechanized whether leadership admits it or not.
+
+The doctrine is simple:
+
+If the purpose of the control is judgment, accountability, escalation, exception handling, or stop authority, the control must remain human in substance, not just in appearance.
+
+AI may support the control. It may surface data, summarize evidence, flag anomalies, and accelerate review. But it must not replace the very human function the control was created to protect.
+
+A control ceases to be human when:
+- The reviewer cannot realistically challenge the output
+- The pace of execution makes intervention impractical
+- The system frames the decision before the human sees it
+- The human lacks authority to stop or redirect
+- The evidence needed for independent judgment is no longer visible
+
+At that point, the organization has not automated a control. It has removed one.
+
+---
+
+Governance Implication
+
+Where controls are intended to govern consequential decisions, organizations must test whether the human role is still capable of meaningful judgment and intervention. If not, the control should not be represented as human oversight.
+
+---
+
+Board-Level Question
+
+Where we say a human remains in control, can that person still truly question, stop, or redirect the decision before it becomes action?
+
+---
+
+UPproach™
+Structural governance for AI systems
+© 2026 UPproach. All rights reserved.
+Contact: tom@upproach.ai

@@ -1,0 +1,79 @@
+Wisdom Erosion™
+A Governance Doctrine on the Structural Loss of Institutional Judgment Under Automation
+
+---
+
+Wisdom Erosion™ is the gradual loss of organizational judgment, context, and decision-making capability. Wisdom Erosion™ occurs when experience, tacit knowledge, and critical thinking are displaced by automation, optimization, or AI systems and entry-level roles that transmit institutional knowledge and professional judgment are eliminated or bypassed.
+
+Wisdom Erosion™ does not announce itself.
+
+Unlike skill gaps or training deficits, it happens silently:
+
+- When decisions are optimized without understanding why they were made
+- When processes are automated before they are understood
+- When AI replaces judgment rather than supporting it
+- When entry-level positions are removed, depriving organizations of their knowledge pipeline and depriving early-career employees of the opportunity to learn how work actually functions
+- When institutional memory exits faster than it is replenished
+
+Over time, organizations may appear more efficient while becoming less capable of recognizing risk, exceptions, and second- and third-order consequences.
+
+---
+
+Expanded Impact: The Entry-Level Collapse
+
+Wisdom Erosion™ accelerates when organizations remove or hollow out entry-level roles under the assumption that:
+
+- AI can replace "low-value" work
+- Training can be skipped in favor of tools
+- Judgment can be inferred rather than learned
+
+In reality, these roles are where:
+
+- Context is absorbed
+- Constraints are understood
+- Trade-offs become visible
+- Accountability is learned through consequence
+- Professional norms and work discipline are formed
+
+When this layer disappears, organizations lose both:
+
+1. Their future experts and oversight, as well as
+2. Their mechanism for renewing judgment at scale
+
+The result is a workforce that can operate tools but cannot explain, defend, or safely override decisions.
+
+---
+
+Why This Matters
+
+Wisdom Erosion™ does not create immediate failure. It creates delayed fragility.
+
+When disruption occurs — losing regulatory, operational, reputational oversight — the organization discovers:
+
+- No one understands how decisions were historically made
+- No one remembers why safeguards existed
+- No one knows the steps to verify the process
+- No one was ever trained to think before optimizing
+
+At that point, AI doesn't just amplify risk — it institutionalizes it.
+
+---
+
+Core Principle
+
+Organizations that eliminate apprenticeship in the name of efficiency eventually eliminate judgment altogether.
+
+---
+
+Author's Note
+
+Wisdom Erosion™ is an original organizational and governance concept describing the gradual loss of judgment, institutional knowledge, and human capability when experience, learning pathways, and decision-making are prematurely replaced or obscured by automation, AI, or efficiency-driven design.
+
+This article establishes first public use of the term and concept in the context of workforce design, organizational learning, AI adoption, and long-term enterprise resilience.
+
+---
+
+UPproach™
+Structural governance for AI systems
+© 2026 UPproach. All rights reserved.
+Contact: tom@upproach.ai

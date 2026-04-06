@@ -1,0 +1,140 @@
+Process Viability Before Automation™
+A Governance Doctrine on Process Maturity, Ownership Clarity, and Risk Before Scale
+
+---
+
+Automating a Broken Process Doesn't Fix It — It Scales It
+
+---
+
+Author's Note
+
+This Canonical exists because too many AI initiatives fail for reasons that were visible before automation began.
+
+Not model failure. Not data science failure. Process failure — amplified by speed and scale.
+
+I've watched organizations spend millions optimizing systems that were never viable to begin with, then blame AI when outcomes collapse.
+
+This Canonical is meant to stop that pattern before it becomes expensive.
+
+---
+
+First Use Statement
+
+Process Viability Before Automation™ establishes a non-negotiable rule:
+
+A process must be proven viable before it is automated, augmented, or scaled by AI.
+
+Automation is not a test of viability. AI is not a diagnostic tool. Scale is not forgiveness.
+
+If a process does not reliably produce the intended outcome without AI, AI will not fix it.
+
+It will accelerate its failure.
+
+---
+
+The Problem This Canonical Exists to Prevent
+
+Organizations routinely mistake motion for progress.
+
+They:
+- Automate processes that are undocumented
+- Optimize workflows no one fully understands
+- Scale decisions whose assumptions are outdated
+- Deploy AI into systems already held together by tacit knowledge and heroics
+
+When those systems fail, AI gets blamed.
+
+That diagnosis is wrong.
+
+The failure existed before automation. AI simply removed the friction that was hiding it.
+
+---
+
+The Canonical Rule
+
+No process may be automated until its viability is explicitly validated.
+
+Viability means:
+- The process achieves its intended outcome
+- Under normal operating conditions
+- With known inputs, clear decision logic, and named accountability
+- Without relying on invisible judgment, tribal knowledge, or exception handling to succeed
+
+If success depends on:
+- "People knowing what to do"
+- "How it's always been handled"
+- "We'll fix it later"
+
+The process is not viable.
+
+---
+
+What This Canonical Rejects
+
+This Canonical explicitly rejects the following assumptions:
+
+- "We'll clean it up after the pilot."
+- "AI will surface the problems for us."
+- "It works most of the time."
+- "The team understands it."
+- "We don't need to slow down."
+
+Pilots do not validate viability. They validate survivability under supervision.
+
+Scale removes supervision.
+
+---
+
+The Uncomfortable Truth
+
+If a process fails quietly today, automation will cause it to fail loudly tomorrow.
+
+AI does not introduce new risk first. It amplifies existing risk.
+
+What was once corrected by judgment becomes policy. What was once caught by experience becomes execution. What was once slow becomes irreversible.
+
+---
+
+Consequences of Ignoring This Canonical
+
+Organizations that violate this Canonical do not experience "AI failure."
+
+They experience:
+- Accelerated process failure
+- At enterprise scale
+- With diffused accountability
+- And no clear rollback path
+
+The result is predictable:
+- Post-hoc governance
+- Blame reassignment
+- Emergency controls
+- And the quiet realization that no one can fully explain how the system is supposed to work anymore
+
+This is how Wisdom Erosion™ begins. This is how Accountability Erosion™ accelerates. This is how AI initiatives quietly turn into operational risk.
+
+---
+
+Governing Implication
+
+Before approving automation, augmentation, or AI deployment, leaders must be able to answer:
+
+"Is this process viable without AI?"
+
+If the answer is unclear, conditional, or defensive — automation is premature.
+
+Not delayed. Not risky. Invalid.
+
+---
+
+Closing Line
+
+Automation is not the beginning of understanding. It is the point at which misunderstanding becomes expensive.
+
+---
+
+UPproach™
+Structural governance for AI systems
+© 2026 UPproach. All rights reserved.
+Contact: tom@upproach.ai

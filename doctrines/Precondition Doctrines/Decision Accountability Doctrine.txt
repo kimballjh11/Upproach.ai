@@ -1,0 +1,73 @@
+Decision Accountability Doctrine
+
+---
+
+Doctrine Statement
+
+A decision path fails when the organization cannot identify who had the authority to make, review, intervene in, or stop it — and who remains accountable for its consequences.
+
+---
+
+Definition
+
+Decision failure is not limited to a wrong outcome. It also occurs when a decision cannot be traced to a named human authority with clear responsibility for oversight, intervention, and consequence.
+
+In AI systems, decision failure and accountability failure often occur together. The system influences or executes an action, but the organization cannot clearly show who owned the decision path. That is a governance failure.
+
+---
+
+Why It Matters
+
+AI increases the speed, scale, and diffusion of decisions. When authority is unclear, accountability weakens. When accountability weakens, failures become harder to detect, harder to stop, and harder to explain.
+
+A system is not governed merely because humans were involved. It is governed only when decision authority and accountability remain clear at the moment the decision matters.
+
+---
+
+What This Doctrine Requires
+
+For any material AI-influenced decision, the organization must be able to show:
+
+- Who authorized the decision path
+- Who was responsible for oversight
+- Who had authority to intervene or stop it
+- Who is accountable for the outcome
+- What evidence proves that authority existed at execution time
+
+---
+
+Failure Condition
+
+If those answers are unclear, disputed, retrospective, or undocumented, the decision path has failed.
+
+---
+
+Core Principle
+
+A decision that cannot be tied to named authority and accountable ownership is not a governed decision.
+
+- If no one can clearly own the decision path, governance has already failed.
+- An unowned decision is an ungoverned decision.
+- Where decision authority is unclear, accountability has already collapsed.
+
+---
+
+Board-Level Relevance
+
+Boards and executive leaders should treat unclear decision ownership as a material governance defect. The central question is not whether AI participated. The question is whether accountability remained intact while it did.
+
+---
+
+Related Doctrines
+
+- Named Accountability Doctrine
+- Execution-Time Authority Doctrine
+- Intervention Before Escalation Doctrine
+- Admissibility Before Execution Doctrine
+
+---
+
+UPproach™
+Structural governance for AI systems
+© 2026 UPproach. All rights reserved.
+Contact: tom@upproach.ai

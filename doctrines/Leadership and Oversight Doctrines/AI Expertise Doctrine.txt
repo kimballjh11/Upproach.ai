@@ -1,0 +1,76 @@
+AI Expertise Doctrine
+AI expertise is often claimed too early, too broadly, and with too little regard for context.
+
+---
+
+Using AI does not create expertise.
+Deploying AI does not create expertise.
+Speaking fluently about AI does not create expertise.
+
+Expertise must be judged in relation to the specific decision, workflow, industry, risk environment, and consequences at issue.
+
+A person may be experienced with prompts, tools, models, and demonstrations, yet still be a beginner in the moment AI is introduced into a regulated business process, a clinical decision path, a financial control environment, a legal review workflow, or any other setting where accuracy, admissibility, accountability, and consequence matter.
+
+That is the problem.
+
+AI expertise is too often treated as portable, when in practice it is conditional.
+It does not automatically transfer from visibility to judgment, from experimentation to governance, or from technical familiarity to institutional authority.
+
+The first use of AI in any material business context should be treated as beginner territory, regardless of how advanced the user appears to be.
+
+Because the question is not whether someone knows how to use AI.
+
+The question is whether they understand:
+- Who is accountable
+- What can go wrong
+- How failure will appear
+- What evidence will exist afterward
+- Whether the organization can still reconstruct the decision once AI influence is embedded into the process
+
+---
+
+The Doctrine
+
+There are no true AI experts in the abstract.
+There are only people with varying levels of experience facing specific forms of consequence.
+
+The moment context changes, claimed expertise must be re-earned.
+
+In AI, confidence travels faster than judgment.
+That is why organizations should distrust broad claims of expertise, especially when they are detached from domain consequence, governance burden, and decision accountability.
+
+The more material the outcome, the less relevant generic AI expertise becomes.
+
+What matters is not who sounds advanced.
+What matters is who understands the consequences of being wrong.
+
+---
+
+Implication
+
+Organizations should stop asking, "Do we have AI experts?"
+
+They should ask:
+- Who here understands this decision well enough to challenge the AI?
+- Who owns the outcome if it fails?
+- Who has authority to stop it?
+- Who can explain what happened afterward?
+
+That is the standard.
+
+AI expertise that cannot survive those questions is not expertise.
+It is performance.
+
+---
+
+Closing Line
+
+In AI, expertise is not proven by fluency with the tool.
+It is proven by understanding the consequence of its use.
+
+---
+
+UPproach™
+Structural governance for AI systems
+© 2026 UPproach. All rights reserved.
+Contact: tom@upproach.ai

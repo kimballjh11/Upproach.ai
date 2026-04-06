@@ -1,0 +1,203 @@
+AI Intervention Architecture™
+Canonical
+
+---
+
+AI Intervention Architecture™ is the governance structure that determines whether, when, how, and by whom an AI-driven process can be interrupted, challenged, redirected, escalated, or stopped once it is in motion.
+
+It exists because AI failure is rarely a single event. More often, failure is the result of a process continuing unchecked across time, across steps, across handoffs, and across organizational boundaries after warning signs were already present. In that sense, the core governance problem is not only whether the system was designed correctly at the start. It is whether the organization built a credible architecture for intervention after deployment, during execution, and before harm compounds.
+
+Most governance frameworks concentrate on approval, validation, documentation, and monitoring. Those matter. But they are incomplete if they do not answer the harder operational question:
+
+When the process begins to drift, who can intervene, on what authority, through what mechanism, and with what effect?
+
+That is the role of AI Intervention Architecture™.
+
+A system may be technically functional, policy-aligned, and procedurally approved, yet still be organizationally dangerous if no effective intervention path exists once conditions change. In that environment, governance becomes observational rather than operational. The organization may detect risk, but detection without interruption is only informed helplessness.
+
+AI Intervention Architecture™ therefore shifts the governance conversation from static control to live control.
+
+It asks:
+- Where are the intervention points?
+- What conditions trigger intervention?
+- Who is authorized to act?
+- What forms of intervention are available?
+- What happens downstream once intervention occurs?
+- Can the intervention be evidenced, defended, and reconstructed later?
+
+Without those answers, the organization does not have control. It has only visibility into loss formation.
+
+---
+
+Why It Matters
+
+AI systems increasingly operate inside workflows that move faster than traditional review structures were designed to handle. They summarize, recommend, prioritize, route, classify, initiate, and sometimes execute before meaningful human scrutiny can occur. As this happens, the window for intervention narrows. Delay becomes design. Silence becomes permission. Continuation becomes the default.
+
+In that environment, failure does not require a malicious model, an obvious hallucination, or a catastrophic bug. It only requires a system to keep going after the facts, authority, context, or conditions that justified its actions have changed.
+
+That is why intervention must be architected.
+
+Not improvised.
+
+Not assumed.
+
+Not left to "someone will notice."
+
+A mature organization does not merely ask whether the AI can perform. It asks whether the enterprise can interrupt performance when performance is no longer appropriate.
+
+---
+
+What AI Intervention Architecture™ Recognizes
+
+AI Intervention Architecture™ recognizes that intervention is not a single act. It is a structured capability.
+
+It includes, at minimum:
+
+Detection
+The ability to identify that something has changed, drifted, escalated, or become inadmissible.
+
+Authority
+The explicit right of a person, role, or function to challenge, pause, override, escalate, or stop the process.
+
+Mechanism
+The practical means by which intervention occurs, not merely the theoretical right to intervene.
+
+Timing
+The point at which intervention remains meaningful, before downstream consequences compound.
+
+Containment
+The ability to limit spread, prevent further execution, and isolate affected outputs or decisions.
+
+Escalation
+The structured path for transferring concern when frontline personnel lack sufficient power or certainty.
+
+Reconstruction
+The evidentiary record showing what was seen, who acted, what authority they exercised, and what happened next.
+
+If any of these are absent, intervention is weakened. If several are absent, governance becomes decorative.
+
+---
+
+The Core Principle
+
+A governable AI system is not defined only by what it is allowed to do. It is defined by how effectively the organization can intervene when it should no longer continue.
+
+That distinction matters.
+
+Many organizations build approval architecture. Fewer build intervention architecture.
+
+Approval architecture answers:
+How did this system get permission to begin?
+
+Intervention architecture answers:
+How does this system lose permission to continue?
+
+That second question becomes more important as systems become more autonomous, more embedded, more interconnected, and more trusted.
+
+---
+
+Common Failure Pattern
+
+The most common intervention failure does not begin with technical breakdown. It begins with structural absence.
+
+The organization has:
+- No defined intervention points
+- No named stop authority
+- No escalation path across silos
+- No threshold for pause or override
+- No mechanism to challenge machine-generated momentum
+- No documentation proving intervention was possible in practice
+
+So the process continues.
+
+And because it continues, every additional step makes intervention harder, more political, more expensive, and more reputationally threatening.
+
+By the time leaders act, they are not intervening in a contained process. They are managing accumulated consequences.
+
+That is why AI Intervention Architecture™ belongs upstream in governance design, but remains essential throughout runtime.
+
+---
+
+Relationship to Other Canonicals
+
+Truth Before It Costs Millions™ asks whether the organization is willing to confront reality early, before scale turns small errors into institutional exposure.
+
+Accountability Erosion™ describes what happens when responsibility diffuses across systems, functions, and vendors until no one clearly owns the outcome.
+
+AI Stop Authority™ focuses on the explicit right to halt or suspend action.
+
+AI Intervention Architecture™ is broader. It is the structural design that makes stop authority operational, escalation credible, challenge survivable, and intervention effective across the lifecycle of execution.
+
+Put simply:
+
+Stop Authority is a power.
+AI Intervention Architecture™ is the system that makes that power real.
+
+---
+
+Diagnostic Questions
+
+An organization likely lacks AI Intervention Architecture™ if it cannot answer questions such as:
+
+- Where in the workflow can the process be interrupted?
+- Who can challenge an output before it becomes action?
+- Who can halt execution once it has started?
+- What thresholds trigger review, pause, escalation, or shutdown?
+- What happens if one silo sees risk but another owns the process?
+- Can a frontline employee intervene without retaliation or procedural paralysis?
+- Does intervention stop only the current output, or the entire chain of downstream effects?
+- Where is the intervention documented?
+- Can the organization reconstruct who intervened, why, under what authority, and with what result?
+
+If those answers are vague, political, or dependent on personalities rather than structure, the intervention architecture is weak.
+
+---
+
+Canonical Statement
+
+AI Intervention Architecture™ is the structured capability by which an organization preserves meaningful control over AI-driven processes after they begin. It defines the intervention points, authorities, mechanisms, thresholds, escalation paths, and evidentiary records required to interrupt, challenge, redirect, contain, or stop execution before drift becomes damage and momentum becomes liability.
+
+---
+
+Closing Doctrine
+
+Organizations often assume governance failure begins where the model fails.
+
+It often begins earlier and deeper than that.
+
+It begins where intervention was never truly designed.
+
+Because the real question is not simply whether the system can act.
+
+The real question is whether the organization can still act against the system once the system is already in motion.
+
+When it cannot, governance has already weakened.
+
+And when governance weakens under motion, failure does not arrive all at once.
+
+It accumulates.
+
+Silently.
+
+Structurally.
+
+Then suddenly, publicly.
+
+---
+
+Author's Note
+
+AI Intervention Architecture™ was developed to name a governance condition that becomes visible only after AI moves from recommendation to embedded operational influence: the absence of a designed means to interrupt execution once it is underway. It extends the broader AI Consequences framework by focusing not merely on approval or accountability, but on the live organizational capacity to intervene before harm compounds.
+
+---
+
+First Use
+
+First introduced by Tom Staskiewicz as part of the developing AI Consequences body of work on AI governance, operational control, and second- and third-order institutional risk.
+
+---
+
+UPproach™
+Structural governance for AI systems
+© 2026 UPproach. All rights reserved.
+Contact: tom@upproach.ai

@@ -1,0 +1,84 @@
+Initial Commit Doctrine
+Most AI risk does not begin at deployment.
+
+It begins at the moment of initial commit.
+
+---
+
+The initial commit is the point at which an organization first binds itself to an AI direction, workflow, architecture, vendor relationship, or operating assumption in a way that becomes harder to question later. It is the moment enthusiasm begins converting into structure.
+
+At that point, the organization is no longer merely discussing AI.
+
+It is shaping authority, documentation, dependency, and momentum around it.
+
+That is why the initial commit matters.
+
+Early AI decisions are often treated as provisional, experimental, or low-risk because they appear small. A pilot is framed as temporary. A vendor selection is framed as exploratory. A workflow adjustment is framed as operational convenience. But these early moves are rarely neutral. They establish the path others will inherit, defend, fund, and scale.
+
+The first commit creates direction.
+
+Direction creates momentum.
+
+Momentum resists scrutiny.
+
+Once that happens, later governance often becomes an attempt to control what should have been challenged before it was allowed to form.
+
+This is the structural error.
+
+Organizations tend to assume governance becomes necessary when AI becomes material. In reality, material exposure often begins much earlier, when foundational assumptions are accepted without disciplined challenge. By the time executive concern appears, the organization may already have embedded the tool, adapted the process, shifted responsibility, and normalized the output.
+
+The issue is not simply that the first step was wrong.
+
+The issue is that the first step acquired legitimacy before it earned it.
+
+Initial Commit Doctrine holds that the earliest commitment to an AI path deserves disproportionate scrutiny because later correction becomes more expensive, more political, and less likely. The first governance question is not whether the system works. It is whether the organization should be committing to this path at all, under these assumptions, with these controls, and with this level of evidence.
+
+This is where many AI efforts become structurally dangerous.
+
+They are committed under pressure.
+
+Pressure to move fast.
+
+Pressure to keep up.
+
+Pressure to satisfy leadership.
+
+Pressure to demonstrate innovation.
+
+Under that pressure, concerns raised at the beginning are often dismissed as caution, delay, or resistance. But the organization is not reducing risk by pushing forward. It is often shifting risk downstream, where reversal will cost more and accountability will be harder to reconstruct.
+
+This is why the initial commit must be treated as a governance event, not a project milestone.
+
+Before the organization commits, it should be able to answer a small number of hard questions:
+
+- Who is accountable if this path fails?
+- What assumptions are being accepted without proof?
+- What process weaknesses are being hidden by automation enthusiasm?
+- What evidence supports this decision to proceed now?
+- Who has authority to stop or reverse this decision later?
+- Where will this commitment be documented in a way others can reconstruct?
+
+If those questions cannot be answered at the beginning, the organization is not committing intelligently.
+
+It is committing optimistically.
+
+And optimism is not governance.
+
+Initial Commit Doctrine exists because many later AI failures are not truly later failures at all. They are early failures that were authorized, normalized, and scaled. The visible incident comes at the end. The real governance failure happened much earlier, when the first commitment passed without sufficient scrutiny.
+
+The first commit is where exposure begins to take shape.
+
+The first commit is where authority starts to narrow.
+
+The first commit is where reversal quietly becomes harder.
+
+The first commit is where governance must speak clearly, or remain silent until the cost is far higher.
+
+Truth Before It Costs Millions™ means challenging the initial commit before momentum turns assumption into institutional fact.
+
+---
+
+UPproach™
+Structural governance for AI systems
+© 2026 UPproach. All rights reserved.
+Contact: tom@upproach.ai

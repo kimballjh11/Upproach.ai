@@ -1,0 +1,71 @@
+Intervention Before Escalation Doctrine
+Problems rarely become material at the moment they begin. They become material when early signals go unintervened, authority remains unused, and escalation is allowed to replace disciplined interruption.
+
+---
+
+The Intervention Before Escalation Doctrine holds that sound governance requires the capacity to interrupt conditions of growing risk before those conditions harden into institutional, financial, legal, or reputational events.
+
+Escalation is not evidence of governance strength. In many cases, it is evidence that governance acted too late.
+
+Effective organizations do not wait for failure to become obvious, material, or publicly defensible before responding. They establish intervention points early, assign authority clearly, and create conditions where pause, challenge, and stop decisions can be exercised before exposure compounds.
+
+In AI environments, this doctrine becomes more important, not less. AI can accelerate output, influence, and decision propagation faster than traditional management signals can recognize. By the time an issue reaches formal escalation, the damage may already be embedded in workflows, records, communications, or downstream decisions.
+
+This doctrine therefore asserts:
+
+The quality of governance is measured not by how well an organization escalates visible failure, but by how reliably it intervenes before escalation becomes necessary.
+
+Where intervention is absent, escalation becomes theater.
+Where authority is unclear, warnings accumulate without effect.
+Where early interruption is culturally or structurally discouraged, risk is not managed — it is merely delayed.
+
+The governing question is not only:
+
+Who escalated the issue?
+
+It is first:
+
+Why was intervention not exercised sooner?
+
+---
+
+Doctrine Implications
+
+- Escalation should never be the first meaningful control.
+- Intervention authority must exist before materiality is reached.
+- Early signals must be treated as governance inputs, not nuisances.
+- Pause and stop mechanisms must be operational, not symbolic.
+- Organizations must distinguish between awareness of a problem and authority to interrupt it.
+
+---
+
+Board-Level Test
+
+If the issue had been interrupted earlier, would escalation still have been necessary?
+
+If the answer is no, the governance failure was not the event itself.
+
+It was the absence of intervention before escalation.
+
+---
+
+Closing Line
+
+Escalation is often celebrated as responsible governance. More often, it is evidence that intervention came too late.
+
+---
+
+Related Doctrines and Canonicals
+
+- AI Stop Authority™
+- AI Intervention Architecture™
+- Execution-Time Authority Doctrine
+- Initial Commit Doctrine
+- Truth Before It Costs Millions™
+
+---
+
+UPproach™
+Structural governance for AI systems
+© 2026 UPproach. All rights reserved.
+Contact: tom@upproach.ai

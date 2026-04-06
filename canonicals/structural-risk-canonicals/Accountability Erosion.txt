@@ -1,0 +1,107 @@
+Accountability Erosion™
+A Framework for Preserving Named Accountability in Automated Decision Environments
+
+---
+
+Accountability Erosion™ — Canonical Definition
+
+Accountability Erosion™ is the gradual breakdown of clear ownership, decision rights, and consequence attribution as responsibility diffuses across tools, teams, automation, and AI systems.
+
+It occurs when:
+
+- Decisions are made, but no one is clearly responsible
+- Authority exists without explicit obligation
+- Systems act faster than governance can assign ownership
+- Oversight is assumed to be "embedded" rather than explicitly designed
+
+Unlike isolated control failures, Accountability Erosion™ is systemic—and often invisible until an incident, audit, or public failure forces the question: "Who was actually accountable for this?"
+
+---
+
+How Accountability Erosion™ Happens
+
+Accountability erodes silently when organizations:
+
+- Replace named decision-makers with shared inboxes, workflows, or committees
+- Treat vendor controls or "tool-level governance" as a substitute for organizational accountability
+- Allow AI systems to recommend, rank, escalate, or act without documented human decision rights
+- Blur the line between advisory systems and decision-making systems
+- Scale pilots without assigning who owns outcomes, not just operations
+
+The result is a structure where everyone participates—but no one owns the consequence.
+
+---
+
+Why AI Accelerates Accountability Erosion™
+
+AI doesn't just automate tasks. It rearranges responsibility.
+
+When AI enters a workflow:
+
+- Decisions become distributed across data, models, prompts, thresholds, and exception handling
+- Accountability fragments across IT, business, risk, vendors, and "the system"
+- Leaders mistake capability for authority
+- Speed masks the absence of ownership—until something breaks
+
+AI systems don't eliminate accountability. They expose whether it was ever truly assigned.
+
+---
+
+Accountability Erosion™ vs. Governance Gaps
+
+Governance Gap:
+- Missing policies
+- Weak controls
+- Poor documentation
+- Compliance failure
+
+Accountability Erosion™:
+- Missing owners
+- Diffused responsibility
+- No named decision-maker
+- Leadership failure
+
+You can have strong policies and still suffer Accountability Erosion™ if no one is explicitly accountable for outcomes.
+
+---
+
+Board-Level Warning
+
+If accountability is not named before automation, it will be disputed after failure.
+
+Boards don't get blamed for lacking dashboards. They get blamed for unclear accountability.
+
+---
+
+Diagnostic Signals (Early Warnings)
+
+You may be experiencing Accountability Erosion™ if:
+
+- Leaders say, "That decision was made by the system"
+- Risk is escalated, but ownership is unclear
+- AI outputs influence outcomes without a clear approver
+- Exceptions exist, but no one owns them
+- Everyone can explain the process—but no one can say, "That was my call"
+
+---
+
+Canonical Relationship Map
+
+- Wisdom Erosion™ → Loss of judgment and context
+- Accountability Erosion™ → Loss of ownership and consequence
+- Process Viability Before Automation™ → Prevents both
+- AISLC™ → Enforces accountability across the AI lifecycle
+- Truth Before It Costs Millions™ → Surfaces erosion before scale
+
+---
+
+Core Principle
+
+Accountability cannot be automated, delegated to a vendor, or embedded in a tool. It must be explicitly designed, named, and enforced—before scale.
+
+---
+
+UPproach™
+Structural governance for AI systems
+© 2026 UPproach. All rights reserved.
+Contact: tom@upproach.ai

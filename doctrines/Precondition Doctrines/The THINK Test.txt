@@ -1,0 +1,29 @@
+The Think Test Doctrine
+AI should not be introduced to replace thinking where thinking is the control.
+
+---
+
+The Think Test Doctrine holds that any proposed AI use must first answer a harder question than whether it can produce an output, increase speed, or reduce labor. It must answer whether the use of AI preserves, strengthens, or weakens the human judgment the process depends upon. If the primary purpose of the AI is to avoid thinking, avoid scrutiny, avoid expertise, or bypass the discomfort of human judgment, then the organization is not implementing intelligence. It is installing a mechanism for amplified error.
+
+The most dangerous AI deployments do not begin with malicious intent. They begin with convenience. A team wants faster summaries. A leader wants fewer delays. A process owner wants less friction. An organization under pressure starts to confuse reduced effort with improved decision quality. But where judgment is a control, reducing thinking is not efficiency. It is control failure in its earliest form.
+
+This is the core of the doctrine: AI must be tested not only for capability, but for cognitive displacement. If the system removes the need to ask hard questions, challenge assumptions, interpret context, or apply experience, then the AI is not supporting the process. It is displacing the very function that made the process reliable. The result is not simply bad output. It is gradual dependency on synthetic confidence in places where organizational responsibility still requires human thought.
+
+The Think Test becomes most important where the work appears routine. In many organizations, judgment hides inside ordinary actions: drafting, summarizing, triaging, reviewing, escalating, approving. These do not always look like moments of executive decision-making, but they often determine what gets noticed, what gets challenged, and what gets allowed to continue. Once AI is inserted into those points, the question is no longer whether the output sounds plausible. The question is whether the organization has quietly removed the thinking that once prevented error from scaling.
+
+An AI use fails the Think Test when its real value proposition is that people no longer need to understand the work as deeply, question the output as carefully, or exercise the same level of professional judgment as before. It fails when speed becomes a substitute for scrutiny. It fails when convenience becomes a substitute for comprehension. It fails when automation is embraced not because the process is stronger, but because leadership is tired of the burden of thinking through complexity.
+
+This is why the Think Test is not philosophical. It is operational. It is a governance screen. It helps determine whether AI is being used to improve decisions or simply to make them feel easier. In practice, many organizations are not using AI to think better. They are using AI to think less. And when that becomes the hidden objective, the downstream failures are not accidental. They are structural.
+
+The doctrine therefore requires an explicit governance question before adoption: Is this AI helping qualified humans think better, or is it being introduced so fewer people have to think at all? If the honest answer is the latter, the risk is already material, even before the first failure appears. Because once thinking is removed from the process, the organization has also weakened its ability to detect drift, challenge error, and explain why a decision was made.
+
+The deeper implication is simple: AI should never be allowed to become a socially acceptable substitute for judgment. When the desire to automate is really a desire to escape human responsibility, governance has already been bypassed. The system may still appear productive. It may even appear successful for a time. But its success rests on borrowed judgment, thinning oversight, and accumulating consequences that will only become visible later.
+
+The Think Test Doctrine therefore stands as a precondition to responsible AI use: if the purpose or practical effect of the system is to reduce the thinking that the process materially depends upon, the organization is not governing AI. It is institutionalizing unexamined risk.
+
+---
+
+UPproach™
+Structural governance for AI systems
+© 2026 UPproach. All rights reserved.
+Contact: tom@upproach.ai
